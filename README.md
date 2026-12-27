@@ -67,6 +67,10 @@ All deliberately included records are available to an admitted local client. Sel
 
 ## Understand the decisions in a container
 
+**Does a Saturday preview change the opening day?** In the [garden example](https://github.com/fieldlight-institute/mella-core/blob/bc17a56981aef808ac011f2da20cde1576675ff7/tests/test_decision_reader.py#L117-L127), the garden opens on Sunday. One conversation adds a Saturday opening for the preview only. The test checks that the original plan remains in the preview’s history and that Sunday still governs the other conversation.
+
+The example records the scope of the exception explicitly. Mella Core replays that decision so you can inspect why the two conversations have different instructions.
+
 For an existing container with a `mella.decisions/1` journal:
 
 ```sh
